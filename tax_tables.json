@@ -1,0 +1,32 @@
+{
+  "version": "2025/2026",
+  "effective_date": "2025-03-01",
+  "tables": {
+    "paye_brackets": [
+      {"from": 0.0, "to": 237100.0, "rate": 18.0, "base": 0.0},
+      {"from": 237101.0, "to": 370500.0, "rate": 26.0, "base": 42678.0},
+      {"from": 370501.0, "to": 512800.0, "rate": 31.0, "base": 77362.0},
+      {"from": 512801.0, "to": 673000.0, "rate": 36.0, "base": 121475.0},
+      {"from": 673001.0, "to": 857900.0, "rate": 39.0, "base": 179147.0},
+      {"from": 857901.0, "to": 1817000.0, "rate": 41.0, "base": 251258.0},
+      {"from": 1817001.0, "rate": 45.0, "base": 644489.0}
+    ],
+    "rebates": {
+      "primary": 17235.0,
+      "secondary": 9444.0,
+      "tertiary": 3145.0
+    },
+    "medical_credits": {
+      "main_member": 364.0,
+      "dependent": 246.0
+    },
+    "uif": {
+      "ceiling": 17712.0,
+      "rate": 1.0
+    },
+    "sdl": {
+      "ceiling": 1000.0,
+      "rate": 1.0
+    }
+  }
+}
